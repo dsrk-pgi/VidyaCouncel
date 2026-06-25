@@ -1,0 +1,16 @@
+{
+  "name": "counselflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ABVMU CNET-2026 SGPGIMS College of Nursing Counseling Platform",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "seed": "npm run seed --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "start:host": "npm run build --prefix frontend && npm start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
